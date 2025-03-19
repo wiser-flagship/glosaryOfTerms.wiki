@@ -22,7 +22,7 @@ Welcome to the Glosay of terms, we can start collecting terms here
 | **indirect emissions** | | 
 | **instance of modelling concept** | the choice of modelling concept in a given assessment standard | | 
 | **LCA-database**| a database providing characterisation factors for different activities| | 
-| **location-based electricity modelling **| | |
+| **location-based electricity modelling**| | |
 | **LULUCF** | | |
 | **market-based electricity modelling** | | |
 | **mass-based transport allocation** | | |

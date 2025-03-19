@@ -1,6 +1,6 @@
 Welcome to the Glosay of terms, we can start collecting terms here
-| Term | Definition | Example |
-|------|-------------|--------|
+| Term | Definition | Example | Equivalent in GHG Protocol Scope 3 | Equivalent in ISO 14064 |
+|------|-------------|--------| -------- | ------ |
 | activity categories| | |
 | allocation for recycling/energy recovery | |
 | assessment standard | a set of rules guiding the assessment, including rules on the calculation of the assessment results for the impact categories and rules on reporting/disclosure |

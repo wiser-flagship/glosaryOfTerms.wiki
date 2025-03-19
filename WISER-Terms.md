@@ -3,7 +3,7 @@ Welcome to the Glosay of terms, we can start collecting terms here
 |------|-------------|--------| -------- | ------ |
 | **activity categories**| | |
 | **allocation for recycling/energy recovery** | |
-| **assessment standard** | a set of rules guiding the [assessment](Additional_Terms#assessment), including rules on the calculation of the assessment results for the impact categories and rules on reporting/disclosure||
+| **assessment standard** | a set of rules guiding the assessment, including rules on the calculation of the [assessment-results](Additional_Terms#assessment results) for the impact categories and rules on reporting/disclosure||
 | **attributional modelling approach**| the environmental or social impact of activities is modelled based on the actual production system and its current impact
 | **carbon sequestration** | | |
 | **consequential modelling approach** |  the environmental or social impact of activities is modelled based on potential future changes in the production system | | 

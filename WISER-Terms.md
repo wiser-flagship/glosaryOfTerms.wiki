@@ -1,6 +1,4 @@
 Welcome to the Glosay of terms, we can start collecting terms here
-
-# WISER Terms
 | Term | Definition | Example |
 |------|-------------|--------|
 | activity categories| | |
